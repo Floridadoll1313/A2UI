@@ -23,7 +23,7 @@ dependencies = [
     "inspect-ai>=0.3.217",
     "jsonschema>=4.26.0",
     "pydantic>=2.13.3",
-    "pytest>=9.0.3",
+    "pytest>=9.1.0",
     "pytest-asyncio>=1.3.0",
     "pyyaml>=6.0.3",
 ]
